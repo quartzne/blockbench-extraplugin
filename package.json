@@ -1,0 +1,18 @@
+{
+  "name": "blockbench-extraplugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blockbench plugin: mouse rigging, pose dragging and motion recording",
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --watch",
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "tsc --noEmit && node build.mjs"
+  },
+  "devDependencies": {
+    "blockbench-types": "^5.2.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}
